@@ -1,0 +1,21 @@
+Metric,S1 Conventional,S2 Overnight AC,S3 Daytime AC,S4 Daytime DC,S5 Larger battery
+Direct operating cost (LKR/day),9718,8678,8678,8696,8700
+Ownership cost (LKR/day),1754,2958,2958,2309,2393
+Charging equipment (LKR/day),-,146,146,2161,146
+Operational cost (LKR/day),11472,11782,11782,13166,11239
+Carbon cost (LKR/day),1514,515,515,515,521
+Total cost (LKR/day),12985,12297,12297,13681,11760
+Operational cost per order (LKR),56.8,58.3,58.3,65.2,55.6
+"Operational cost, difference from S1 (%)",-,2.7,2.7,14.8,-2.0
+"Total cost, difference from S1 (%)",-,-5.3,-5.3,5.4,-9.4
+Vehicles,2,3,3,2,2
+Battery per vehicle (kWh),-,12.4,12.4,12.4,15.4
+Chargers,-,1,1,1,1
+Investment in vehicles and chargers (LKR million),5.5,6.0,6.0,6.8,4.4
+Trips,4,4,4,4,4
+Total distance (km),214.4,216.2,216.2,217.1,219.7
+Energy charged between trips (kWh),-,0.0,0.0,3.9,0.0
+Emissions (kg CO2e/day),40.4,13.7,13.7,13.7,13.9
+Break-even grid factor (kg CO2e/kWh),-,1.47,1.47,1.47,1.45
+Average total cost of all runs (LKR/day),13029,12330,12338,13704,11769
+Gap to the lower bound (%),2.9,2.5,8.4,2.3,2.5

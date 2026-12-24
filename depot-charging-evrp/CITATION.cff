@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the paper and this repository."
+title: "Model code and results for the paper Depot charging of electric last-mile delivery fleets"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Abeyweera
+    given-names: Randula
+    affiliation: "Department of Civil Engineering, University of Moratuwa, Sri Lanka"
+  - family-names: Perera
+    given-names: Loshaka
+    affiliation: "Department of Finance, Supply Chain and Transportation, North Dakota State University, ND, USA"
+keywords:
+  - last-mile delivery
+  - electric delivery vehicles
+  - depot charging
+  - electric vehicle routing problem
+  - greenhouse gas emissions
+  - grid emission factor
+  - Sri Lanka
