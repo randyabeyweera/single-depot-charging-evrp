@@ -2,7 +2,7 @@
 
 Model, solver and results for the paper
 
-> Abeyweera, R. and Perera, L. Depot charging of electric last-mile delivery fleets: Cost and emissions in Colombo, Sri Lanka. Manuscript submitted for publication.
+> Abeyweera, R., Perera, L. and Mudith W. Depot charging of electric last-mile delivery fleets: Cost and emissions in Colombo, Sri Lanka. Manuscript submitted for publication.
 
 The study compares ways of charging a small electric delivery fleet at its depot with a conventional diesel fleet. Routes, trips, vehicles, chargers and charging are optimised together on total cost, which includes the carbon cost.
 
