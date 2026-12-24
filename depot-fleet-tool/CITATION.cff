@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the paper and this tool."
+title: "Depot fleet tool"
+abstract: "Compares a conventional delivery fleet with four electric options for one depot and one day of orders."
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Abeyweera
+    given-names: Randula
+    affiliation: "Department of Civil Engineering, University of Moratuwa, Sri Lanka"
+  - family-names: Perera
+    given-names: Loshaka
+    affiliation: "Department of Finance, Supply Chain and Transportation, North Dakota State University, ND, USA"
+keywords:
+  - last-mile delivery
+  - electric delivery vehicles
+  - depot charging
+  - fleet planning
+  - electric vehicle routing problem
+references:
+  - type: unpublished
+    title: "Depot charging of electric last-mile delivery fleets: Cost and emissions in Colombo, Sri Lanka"
+    authors:
+      - family-names: Abeyweera
+        given-names: Randula
+      - family-names: Perera
+        given-names: Loshaka
